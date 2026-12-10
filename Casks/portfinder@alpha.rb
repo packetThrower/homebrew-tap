@@ -1,9 +1,9 @@
 cask "portfinder@alpha" do
   arch arm: "arm64", intel: "amd64"
 
-  version "4.2.0-beta.1"
-  sha256 arm:   "2049bff48797e04ced41f1888d98dd7f47464a5ccf215672805b973b5538f0e6",
-         intel: "0c96c0a43ec679f941b06d4f15a754b69a1cf105094fe9b0de08d4b06618bf55"
+  version "4.3.0-beta.4"
+  sha256 arm:   "e55bc9324416479fc18a8aa76c1767babb4578489942c931aab6b5637be79748",
+         intel: "3f3ebadffe38546e78b22f6737218f53263692db91951c269040696e6024c6b2"
 
   url "https://github.com/packetThrower/PortFinder/releases/download/v#{version}/PortFinder_#{version}_#{arch}.dmg"
   name "PortFinder Alpha"
