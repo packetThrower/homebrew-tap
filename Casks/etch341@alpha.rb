@@ -1,9 +1,9 @@
 cask "etch341@alpha" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.8.0-beta.1"
-  sha256 arm:   "a025a87171a800c24978af132749ac422fbd5de257339a843b8d85d963821eb5",
-         intel: "1a403a416d77424bf058d94886c699f55fc4266df830d7b78ac20f9ca1445604"
+  version "0.9.0-beta.1"
+  sha256 arm:   "d985eb3611eeaed9284291b5eb206f96bc0329f7eba8b116ead0021166749ba6",
+         intel: "6d68d2a4810bd444925e666eef91a9526a48910baa266c57d9f3af9ad757e92f"
 
   url "https://github.com/packetThrower/etch341/releases/download/v#{version}/etch341-#{version}-#{arch}-macos.dmg"
   name "etch341 Alpha"
