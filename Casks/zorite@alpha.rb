@@ -1,9 +1,9 @@
 cask "zorite@alpha" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.15.0-beta.4"
-  sha256 arm:   "e9f3931b2d0d809f3e66a6d8a9858b108f967d77feeb9ea851da2bdb6595a186",
-         intel: "b0d5549275cb0be7391a5bc5592e8fa8fe889d5f64a0fa43962eefc156b4f42d"
+  version "0.16.0-beta.4"
+  sha256 arm:   "e63c5f11324668ef1d7d2534713e0cd826ddbb2c43e9f42a15dc69c8a90c079c",
+         intel: "453fb65e90d0a2ae43ea793571a36476d1318c5ef366587d19e67cf4071fe81f"
 
   url "https://github.com/packetThrower/zorite/releases/download/v#{version}/Zorite_#{version}_#{arch}.dmg"
   name "Zorite Alpha"
